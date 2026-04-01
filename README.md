@@ -1,8 +1,8 @@
-# 🦜 GeoQuetzal
+# GeoQuetzal
 
 🌐 **English** | [Leer en español](README.es.md) | [Python version](https://pypi.org/project/geoquetzal/) | [geoquetzal.org](https://geoquetzal.org)
 
-**Geographic and census data for Guatemala — the first library of its kind for Central America.**
+**Geographic and census data for Guatemala**
 
 GeoQuetzal gives Guatemalan researchers programmatic access to administrative boundaries, census microdata, and sub-municipal locality indicators, following the same philosophy as [`tigris`](https://github.com/walkerke/tigris)/[`tidycensus`](https://walker-data.com/tidycensus/) for the US and [`geobr`](https://github.com/ipeaGIT/geobr) for Brazil.
 
@@ -250,11 +250,11 @@ Same data, same API philosophy, in Python. See the [Python package](https://pypi
 ## Authors
 
 Developed by **Jorge Yass** and **Anasilvia Salazar** — lecturers at
-Universidad del Valle de Guatemala (UVG) and PhD candidates at Iowa State
+Universidad del Valle de Guatemala (UVG) and PhD students at Iowa State
 University (ISU).
 
 Inspired while mentoring Data Science for Public Good teams and realizing
-that Guatemala — and Central America — had no equivalent to `tidycensus`
+that Guatemala had no equivalent to `tidycensus`
 or `geobr`.
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--1734--1819-green)](https://orcid.org/0000-0002-1734-1819)
