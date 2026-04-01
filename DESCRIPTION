@@ -1,0 +1,44 @@
+Package: geoquetzal
+Title: Geographic and Census Data for Guatemala
+Version: 1.1.1
+Authors@R: c(
+    person("Jorge", "Yass", email = "andres.yass.gt@gmail.com",
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-1734-1819")),
+    person("Anasilvia", "Salazar", email = "anasilvia.salazar@uvg.edu.gt",
+           role = "aut",
+           comment = c(ORCID = "0000-0002-1849-7751")))
+Description: Provides programmatic access to Guatemala's administrative
+    boundaries, census microdata, and sub-municipal locality indicators.
+    Boundaries for 22 departamentos and 340 municipios are bundled from
+    MINFIN (Ministerio de Finanzas Publicas) with INE codes built in.
+    Census microdata from INE's XII Censo 2018 (emigration, households,
+    housing, person-level) is downloaded on demand as Parquet files from
+    GitHub Releases. Pre-aggregated indicators for 20,254 lugares poblados
+    (sub-municipal localities) are available via lugares_poblados(). Voronoi
+    polygon approximations for choropleth mapping at the sub-municipal level
+    are provided via voronoi_lugares_poblados(). The tidycensus/tigris
+    equivalent for Guatemalan researchers — the first census data library
+    for Central America.
+License: MIT + file LICENSE
+URL: https://geoquetzal.org, https://github.com/geoquetzal/geoquetzal-r
+BugReports: https://github.com/geoquetzal/geoquetzal-r/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+Depends:
+    R (>= 4.1.0)
+Imports:
+    sf,
+    jsonlite,
+    stringi,
+    curl,
+    tools
+Suggests:
+    nanoparquet,
+    dplyr,
+    ggplot2,
+    tmap,
+    mapview,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
